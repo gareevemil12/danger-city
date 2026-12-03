@@ -6,9 +6,10 @@
 
 **[DangerCity.apk](https://github.com/gareevemil12/danger-city/releases/latest/download/DangerCity.apk)** — 5,75 МиБ
 
+- Версия **1.2** — исправлено управление: D / стик вправо теперь ведут вправо, руль машины поворачивает в правильную сторону.
 - Android 7.0+ (API 24+)
 - Интернет не нужен
-- SHA-256: `569482832386717ea6fa5b02eb6cfa7f6837c4e9e5c9d4e2adb4511c8bd738b7`
+- SHA-256: `2167bc81738e1651e41907d0e00bc2c93da64ad87cd800876119497bc02f0980`
 
 ## Установка
 
