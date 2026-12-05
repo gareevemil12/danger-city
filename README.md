@@ -4,12 +4,13 @@
 
 ## Скачать
 
-**[DangerCity.apk](https://github.com/gareevemil12/danger-city/releases/latest/download/DangerCity.apk)** — 5,75 МиБ
+**[DangerCity.apk (последняя версия)](https://github.com/gareevemil12/danger-city/releases/latest/download/DangerCity.apk)** — 6,16 МиБ
 
-- Версия **1.2** — исправлено управление: D / стик вправо теперь ведут вправо, руль машины поворачивает в правильную сторону.
+- Версия **1.3** — персонажи заменены на качественные реалистичные 3D-модели людей (CC0, Grab3D) с нормальными анимациями ходьбы/бега; робот-скин убран.
+- Версия **1.2** сохранена как предыдущий релиз (исправление управления).
 - Android 7.0+ (API 24+)
 - Интернет не нужен
-- SHA-256: `2167bc81738e1651e41907d0e00bc2c93da64ad87cd800876119497bc02f0980`
+- SHA-256: `ab57f1f8e3dee42c7c371b567ec4c1b29b7ab688415819bc452b41ed7499beb2`
 
 ## Установка
 
@@ -35,4 +36,12 @@
 | Машина | Сесть / выйти |
 | Тормоз | Ручной тормоз |
 
-Учебный демонстрационный проект. Не связан с Rockstar Games / Take-Two.
+## Предыдущие версии
+
+Старые версии (включая 1.2) доступны на странице релизов: https://github.com/gareevemil12/danger-city/releases
+
+## Модели / лицензии
+
+- Персонажи: CC0 rigged human models от Grab3D (`man-in-t-shirt`, `woman-in-sweater`).
+- Машина: Ferrari 458 Italia (three.js examples / Sketchfab source).
+- Проект учебный/демонстрационный. Не связан с Rockstar Games / Take-Two.
