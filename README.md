@@ -29,7 +29,7 @@
 - Предыдущие версии (1.3.1 / 1.3.0 / 1.2 / 1.1) сохранены: https://github.com/gareevemil12/danger-city/releases
 
 Файл: `DangerCity.apk` (~6.2 MB)  
-SHA-256: `11d89cbe796d052260416c3862da4401064b7f67188a52f1f0639ae2874cb57a`
+SHA-256: `47b2348833c273864829e799fb9cca6d340c8f3f9d3a6593693c70c730e9a141`
 
 ## Установка
 
